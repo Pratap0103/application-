@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application System - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2 class="sidebar-title">Application System</h2>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="#" data-step="1" class="nav-link active">Order Received</a></li>
+                <li><a href="#" data-step="2" class="nav-link">Work Type Identified</a></li>
+                <li><a href="#" data-step="3" class="nav-link">Shutdown Confirmed</a></li>
+                <li><a href="#" data-step="4" class="nav-link">Planning Phase</a></li>
+                <li><a href="#" data-step="5" class="nav-link">Execution Supervision</a></li>
+                <li><a href="#" data-step="6" class="nav-link">Concrete Casting</a></li>
+                <li><a href="#" data-step="7" class="nav-link">Casting Complete</a></li>
+                <li><a href="#" data-step="8" class="nav-link">Supervisor Logs</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button class="logout-btn" id="logoutBtn">Logout</button>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h1 id="stepTitle">Step 1: Order Received from Party</h1>
+                <div class="header-actions">
+                    <button id="newOrderBtn" class="primary-btn">New Order</button>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <!-- Step 1 Content -->
+                <div id="step1" class="step-content active">
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Date Received</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step1Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Steps 2-7 Content Template -->
+                <div id="step2" class="step-content">
+                    <div class="section-tabs">
+                        <button class="tab-btn active" data-section="pending">Pending</button>
+                        <button class="tab-btn" data-section="history">History</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Status</th>
+                                    <th>Last Updated</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step2Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="step3" class="step-content">
+                    <div class="section-tabs">
+                        <button class="tab-btn active" data-section="pending">Pending</button>
+                        <button class="tab-btn" data-section="history">History</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Status</th>
+                                    <th>Last Updated</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step3Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="step4" class="step-content">
+                    <div class="section-tabs">
+                        <button class="tab-btn active" data-section="pending">Pending</button>
+                        <button class="tab-btn" data-section="history">History</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Status</th>
+                                    <th>Last Updated</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step4Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="step5" class="step-content">
+                    <div class="section-tabs">
+                        <button class="tab-btn active" data-section="pending">Pending</button>
+                        <button class="tab-btn" data-section="history">History</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Status</th>
+                                    <th>Last Updated</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step5Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="step6" class="step-content">
+                    <div class="section-tabs">
+                        <button class="tab-btn active" data-section="pending">Pending</button>
+                        <button class="tab-btn" data-section="history">History</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Status</th>
+                                    <th>Last Updated</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step6Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="step7" class="step-content">
+                    <div class="section-tabs">
+                        <button class="tab-btn active" data-section="pending">Pending</button>
+                        <button class="tab-btn" data-section="history">History</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Status</th>
+                                    <th>Last Updated</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step7Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="step8" class="step-content">
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Order Number</th>
+                                    <th>Party Name</th>
+                                    <th>Project Name</th>
+                                    <th>Completion Date</th>
+                                    <th>Final Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="step8Table"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal Container -->
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-content" id="modalContent">
+            <!-- Modal content will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
